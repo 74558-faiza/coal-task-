@@ -13,13 +13,13 @@
 
 | Field | Details |
 | :--- | :--- |
-| **Course** | Computer Organization and Assembly Language |
-| **Course Code** | CS2213 |
-| **Section** | SE3-1 *(Apna section yahan likhein)* |
-| **University** | Riphah International University |
-| **Semester** | Fall 2026 |
-| **Course Coordinator** | Ma'am Nimra Shaheen |
-| **Student** | Faiza Naz *(Ya apna poora naam likhein)* |
+| Course | Computer Organization and Assembly Language |
+| Course Code | CS2213 |
+| Section | SE 3  |
+| University | Riphah International University |
+| Semester | Fall 2026 |
+| Course Coordinator | Ma'am Nimra Shaheen |
+| Student | Faiza Naz  |
 
 ---
 
